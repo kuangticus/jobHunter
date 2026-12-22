@@ -1,2 +1,2 @@
 # jobHunter
-Hunter jobs for me while I traverse this perilous time
+Hunting for jobs in this perilous time
